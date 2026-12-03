@@ -1,0 +1,32 @@
+# Build outputs
+build/
+out/
+dist/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Gradle / Android
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & env
+*.log
+.env
+.env.*
